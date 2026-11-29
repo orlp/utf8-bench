@@ -1,0 +1,13 @@
+[package]
+name = "utf8-bench"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[profile.release]
+codegen-units = 1
+debug = "line-tables-only"
+
+[dependencies]
+rand = { version = "0.10.4", default-features = false }
+rand_pcg = "0.10.3"
